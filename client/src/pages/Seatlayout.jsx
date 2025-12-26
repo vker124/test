@@ -28,7 +28,10 @@ const Seatlayout = () => {
 
   return show? (
     <div className='flex flex-col md:flex-row px-6 md:px-16 lg:px-40 py-30 md:pt-50'>
+      <div className=''>
 
+      </div>
+      <div></div>
     </div>
   ):(
     <Loading />
